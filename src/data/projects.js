@@ -91,7 +91,7 @@ const Projects = [
   "repoLink": "https://github.com/lucasfnCode/App-for-Studio-the-pilates-PI---FATEC",
   "url": null,
   "cover": null,
-  "featured": true,
+  "featured": false,
   "languagues": ["JavaScript"],
   "framework": ["Bootstrap", "Parcel"],
   "prints": [
@@ -114,6 +114,23 @@ const Projects = [
   "prints": [
     "prints/visgo-de-jaca/1.png",
     "prints/visgo-de-jaca/2.png"
+  ]
+},
+{
+  "name": "Leads CRM 100E",
+  "description":
+    "O Leads CRM 100E é um CRM desenvolvido para centralizar os leads da operação e disponibilizá-los de forma justa e transparente entre os corretores.\n"
+    + "A plataforma concentra o cadastro e o acompanhamento dos leads em um único ambiente, com regras de distribuição que tornam o processo equilibrado e rastreável para todos os envolvidos.\n"
+    + "O resultado foi um sistema que organiza o fluxo de leads e reduz a disputa interna, dando mais transparência à operação comercial.",
+  "repoLink": "https://github.com/RudeBoyOne/frontend-leads",
+  "url": null,
+  "cover": null,
+  "featured": true,
+  "languagues": ["Kotlin", "C++", "Java"],
+  "framework": ["Spring", "PlataformIO"],
+  "prints": [
+    "prints/leads-crm-100e/1.jpeg",
+    "prints/leads-crm-100e/2.png"
   ]
 },
  
